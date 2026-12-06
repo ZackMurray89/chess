@@ -7,9 +7,12 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "devDependencies": {
-    "@chess/config": "workspace:*"
+    "@chess/config": "workspace:*",
+    "vitest": "^5.1.2"
   }
 }
