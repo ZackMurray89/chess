@@ -6,6 +6,16 @@ export {
   setPiece,
 } from "./board";
 
+export type { FenResult, ParseResult } from "./fen";
+
+export {
+  createInitialPosition,
+  INITIAL_FEN,
+  parseFen,
+  parseFenOrThrow,
+  positionToFen,
+} from "./fen";
+
 export { charToPiece, oppositeColor, pieceToChar } from "./piece";
 
 export {
