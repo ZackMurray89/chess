@@ -23,3 +23,20 @@ export type Move = {
   readonly to: Square;
   readonly promotion?: PromotionPieceType;
 };
+
+export type CastlingRights = {
+  readonly wK: boolean;
+  readonly wQ: boolean;
+  readonly bK: boolean;
+  readonly bQ: boolean;
+};
+
+export type Position = {
+  readonly board: Board;
+  readonly turn: Color;
+  readonly castling: CastlingRights;
+  /** The Square a pawn skipped over on the previous move, or null */
+  readonly enPassant: Square | null;
+  readonly halfmoveClock: number;
+  readonly fullmoveNumber: number;
+};
